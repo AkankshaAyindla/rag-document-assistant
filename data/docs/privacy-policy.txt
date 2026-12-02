@@ -1,0 +1,43 @@
+Data Privacy Policy (SYNTHETIC DEMO DATA)
+==========================================
+
+This document is entirely fictional and was written for demonstration
+purposes only. It is not legal advice and describes no real company's
+practices.
+
+--- PAGE 1 ---
+
+What We Collect
+
+We collect member names, dates of birth, contact details, and health
+plan information needed to administer coverage. We also collect usage
+data from the member portal, including login times and pages visited.
+
+We do not sell personal information to third parties. Member data is
+shared only with providers, claims processors, and regulators as
+required to administer your plan or as required by law.
+
+--- PAGE 2 ---
+
+Data Retention and Deletion
+
+Inactive member records are retained for 7 years after the last date of
+coverage, in line with our records schedule. After 7 years, records are
+securely deleted, including backups, within 90 days.
+
+Members may request a copy of their personal data or ask for
+corrections at any time by contacting the privacy office at
+privacy@example.org. Requests are fulfilled within 30 days.
+
+--- PAGE 3 ---
+
+Security Measures
+
+All member data is encrypted in transit using TLS 1.2 or higher and at
+rest using AES-256 encryption. Access to member data requires
+multi-factor authentication, and access is reviewed quarterly by the
+security team.
+
+Any suspected data breach must be reported to the security team within
+24 hours of discovery. Affected members are notified within 72 hours
+of a confirmed breach.

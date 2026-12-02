@@ -1,0 +1,46 @@
+NorthStar Health Plan — Member Guide (SYNTHETIC DEMO DATA)
+============================================================
+
+This document is entirely fictional and was written for demonstration
+purposes only. NorthStar Health Plan is not a real company, and none of
+the figures, dates, or policies below are real.
+
+--- PAGE 1 ---
+
+Welcome to NorthStar Health Plan
+
+NorthStar Health Plan offers three coverage tiers: Bronze, Silver, and
+Gold. The Bronze plan has a monthly premium of $210, the Silver plan
+costs $340 per month, and the Gold plan costs $480 per month. All plans
+include preventive care visits at no additional cost to the member.
+
+Your member ID card is mailed within 10 business days of enrollment.
+If you lose your card, you can request a replacement through the member
+portal or by calling member services at 1-800-555-0142.
+
+--- PAGE 2 ---
+
+Filing a Claim
+
+Members must file claims within 90 days of receiving care. Claims filed
+after the 90-day window are denied automatically and cannot be appealed
+on timeliness grounds. To file a claim, log in to the member portal,
+select "Submit a Claim", and upload an itemized bill from your provider.
+
+Claims are processed within 30 business days. If your claim is denied,
+you will receive a written explanation of benefits within 5 business
+days of the decision. You may appeal a denial within 60 days of the
+denial notice by submitting a written appeal through the portal.
+
+--- PAGE 3 ---
+
+Prescription Drug Coverage
+
+NorthStar covers generic drugs with a $10 copay, preferred brand-name
+drugs with a $35 copay, and non-preferred brand-name drugs with a $70
+copay. Specialty drugs require prior authorization and have a 25%
+coinsurance rate.
+
+Prescriptions can be filled at any in-network pharmacy. A 90-day supply
+of maintenance medication is available through the mail-order pharmacy
+program at a reduced copay of $25 for generic drugs.

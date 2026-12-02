@@ -1,0 +1,48 @@
+Claims Processing Handbook (SYNTHETIC DEMO DATA)
+=================================================
+
+This document is entirely fictional and was written for demonstration
+purposes only. All procedures, codes, and timelines below are invented.
+
+--- PAGE 1 ---
+
+Claims Intake
+
+All incoming claims arrive through one of three channels: the member
+portal, the provider EDI feed, or paper mail. Paper claims are scanned
+and digitized within 2 business days of receipt. Every claim is assigned
+a unique 12-digit claim number at intake.
+
+Claims missing a member ID, provider NPI, or date of service are routed
+to the exception queue. The exception queue is reviewed daily by the
+intake team, and incomplete claims are returned to the sender within
+3 business days with a request for the missing information.
+
+--- PAGE 2 ---
+
+Adjudication Rules
+
+A claim is auto-adjudicated when the member is active, the provider is
+in-network, and the billed amount is under $5,000. Claims over $5,000
+require manual review by a senior adjudicator before payment.
+
+Duplicate claims are detected by matching member ID, provider NPI, date
+of service, and procedure code. When a duplicate is found, the second
+claim is denied with reason code DUP-101 and no payment is issued.
+
+Coordination of benefits applies when a member has two active plans.
+The primary plan pays first, and the secondary plan covers the remaining
+eligible balance up to its own benefit limit.
+
+--- PAGE 3 ---
+
+Payment and Reconciliation
+
+Approved claims are paid on a weekly cycle, every Friday. Payments are
+issued by electronic funds transfer for providers enrolled in direct
+deposit, and by paper check for all others. Paper checks are mailed
+within 5 business days of the payment run.
+
+The finance team reconciles paid claims against the general ledger every
+month. Any variance greater than $1,000 must be investigated and
+documented before the month-end close.

@@ -1,0 +1,49 @@
+ETL Runbook — Nightly Claims Pipeline (SYNTHETIC DEMO DATA)
+============================================================
+
+This document is entirely fictional and was written for demonstration
+purposes only. All systems, schedules, and thresholds below are invented.
+
+--- PAGE 1 ---
+
+Pipeline Overview
+
+The nightly claims pipeline extracts data from three source systems:
+the member portal database, the provider EDI feed, and the paper-scan
+archive. Extraction starts at 1:00 a.m. UTC and must finish by 3:00 a.m.
+UTC. The transformed data is loaded into the claims warehouse by
+5:00 a.m. UTC, in time for the morning reporting run.
+
+The pipeline is orchestrated with Apache Airflow. The main DAG is named
+claims_nightly_load and has 14 tasks. A failure in any task triggers an
+alert to the on-call data engineer through PagerDuty.
+
+--- PAGE 2 ---
+
+Data Quality Checks
+
+Every load runs five data quality checks: row-count reconciliation
+against the source, null-rate checks on member ID and claim number,
+duplicate detection on the claim key, date-range validation, and
+referential integrity against the member dimension table.
+
+If any check fails, the load is quarantined and no data is written to
+the production warehouse tables. The data engineering team investigates
+quarantined loads within 4 business hours.
+
+The allowed null rate for the member ID field is 0%. Any null member ID
+fails the load immediately, because claims cannot be attributed without
+a member.
+
+--- PAGE 3 ---
+
+Backfills and Recovery
+
+A backfill reprocesses a date range of source data. Backfills are run
+manually from the Airflow UI and must be approved by the data
+engineering lead. Backfills older than 30 days require additional
+approval from the compliance team.
+
+If the warehouse load fails after 5:00 a.m. UTC, the morning reporting
+run uses the previous day's snapshot and a banner is added to all
+dashboards stating that the data is one day stale.
